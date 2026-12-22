@@ -40,3 +40,7 @@ flowchart TB
 | [[Autonomous-Developer-Runbook]] | Agent execution playbook: test commands, code invariants, Board `#48` vs Issues, DCO, and wiki mirror rules |
 | [[Security-and-Privacy]] | Write-only BYOK Keychain, per-provider cloud consent, Ollama loopback guard, Wax Seal approval window, and OSS purity checks |
 | [[Roadmap]] | Live mirror of ordered Board `#48` feature mini-plans (`PVTI_...`) and bounded repo Issues (`#2..#24`) |
+
+## Canonical Character Art (Brand Decision 141)
+
+All 10 teammate avatars in `ui/avatars/*-512.png` sync strictly from `Colorado-Startups/character-kit/avatars/*-512.png` (SHA-256 verified via `avatars/manifest.json`), while wide cards and keeper stills live in `Colorado-Startups/brand`. On 2026-12-22 (`colympus#33`), `ui/avatars/linken-512.png` was updated to the canonical hand-painted cobalt-tunic elf scout gold-octagon avatar.
